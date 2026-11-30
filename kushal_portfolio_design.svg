@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b1c"/><stop offset=".55" stop-color="#090d22"/><stop offset="1" stop-color="#120b35"/></linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bd55ff"/><stop offset=".55" stop-color="#7b35ff"/><stop offset="1" stop-color="#3925d9"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171a3b" stop-opacity=".94"/><stop offset="1" stop-color="#0d1028" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="cardart" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263c91"/><stop offset=".5" stop-color="#35128c"/><stop offset="1" stop-color="#10152e"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#6e2cff" stop-opacity=".55"/><stop offset="1" stop-color="#6e2cff" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="glowline" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="phoneClip"><rect x="1173" y="108" width="319" height="800" rx="42"/></clipPath>
+    <style>
+      .white{fill:#f8f7ff;font-family:Inter,Arial,sans-serif}.muted{fill:#c7c9e8;font-family:Inter,Arial,sans-serif}
+      .small{font-size:14px}.body{font-size:16px}.nav{font-size:16px}.heading{font-size:27px;font-weight:700}
+      .line{stroke:#39365f;stroke-width:1}.pill{fill:#11152e;stroke:#34305e;stroke-width:1}
+    </style>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#bg)"/>
+  <ellipse cx="1120" cy="130" rx="430" ry="280" fill="url(#glow)" filter="url(#shadow)"/>
+  <ellipse cx="140" cy="870" rx="360" ry="270" fill="url(#glow)" filter="url(#shadow)"/>
+  <path d="M0 0H300C150 85 115 175 0 190Z" fill="#31118b" opacity=".45"/>
+  <path d="M1536 0H1390C1450 120 1480 155 1536 190Z" fill="#5121c8" opacity=".55"/>
+  <path d="M0 412C180 490 235 520 0 590Z" fill="#24116b" opacity=".35"/>
+
+  <!-- Navigation -->
+  <rect x="64" y="24" width="1030" height="62" rx="21" fill="#11142b" fill-opacity=".82" stroke="#302b5a"/>
+  <rect x="101" y="39" width="31" height="34" rx="7" fill="url(#purple)"/>
+  <path d="M109 65V47L124 65M109 56L124 47" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="149" y="63" class="white" font-size="20" font-weight="700">Kushal</text>
+  <g class="nav muted" text-anchor="middle">
+    <text x="450" y="61" fill="#d9c7ff">Home</text><text x="535" y="61">About</text><text x="625" y="61">Projects</text><text x="710" y="61">Skills</text><text x="798" y="61">Contact</text>
+  </g>
+  <rect x="895" y="35" width="107" height="40" rx="20" fill="url(#purple)"/>
+  <text x="948" y="60" class="white" font-size="14" text-anchor="middle" font-weight="600">Contact ↗</text>
+  <circle cx="1040" cy="55" r="20" fill="#171a38" stroke="#39345f"/><circle cx="1040" cy="49" r="6" fill="#c6c4ff"/><path d="M1029 66Q1040 53 1051 66" fill="#c6c4ff"/>
+
+  <!-- Hero copy -->
+  <rect x="103" y="135" width="124" height="35" rx="18" fill="#101a30" stroke="#263454"/>
+  <circle cx="121" cy="152" r="5" fill="#22d99a"/><text x="137" y="158" class="muted" font-size="15">Hello, I'm</text>
+  <text x="102" y="229" class="white" font-size="55" font-weight="800">Kushal <tspan fill="#a34cff">Tamang</tspan></text>
+  <text x="103" y="266" class="white" font-size="22" font-weight="600">Computer Science Student &amp; Developer</text>
+  <text x="103" y="304" class="muted" font-size="17">I build modern, responsive and interactive</text>
+  <text x="103" y="329" class="muted" font-size="17">web experiences with passion for technology.</text>
+  <rect x="103" y="352" width="190" height="48" rx="24" fill="url(#purple)"/>
+  <text x="198" y="382" class="white" font-size="15" text-anchor="middle" font-weight="600">View My Projects  →</text>
+  <rect x="311" y="352" width="138" height="48" rx="24" fill="#0d1027" stroke="#6843c8"/>
+  <text x="380" y="382" class="white" font-size="15" text-anchor="middle">About Me  ↓</text>
+  <g fill="#171b38" stroke="#34315e">
+    <circle cx="119" cy="432" r="18"/><circle cx="173" cy="432" r="18"/><circle cx="227" cy="432" r="18"/><circle cx="281" cy="432" r="18"/>
+  </g>
+  <g class="white" font-size="14" text-anchor="middle" font-weight="700"><text x="119" y="437">gh</text><text x="173" y="437">in</text><text x="227" y="437">▶</text><text x="281" y="437">X</text></g>
+
+  <!-- Hero portrait feature -->
+  <ellipse cx="825" cy="288" rx="240" ry="185" fill="url(#glow)" filter="url(#shadow)"/>
+  <path d="M640 298C690 190 915 104 1030 205C1100 265 1044 388 955 416" fill="none" stroke="#6428e8" stroke-width="1.5"/>
+  <g filter="url(#glowline)">
+    <rect x="704" y="145" width="332" height="300" rx="34" transform="rotate(5 870 295)" fill="url(#purple)" fill-opacity=".35" stroke="#a44cff" stroke-width="3"/>
+  </g>
+  <ellipse cx="690" cy="355" rx="42" ry="17" transform="rotate(-35 690 355)" fill="none" stroke="#a34cff" stroke-width="12" filter="url(#glowline)"/>
+  <ellipse cx="1044" cy="202" rx="38" ry="13" transform="rotate(-28 1044 202)" fill="none" stroke="#a34cff" stroke-width="10" filter="url(#glowline)"/>
+  <!-- Stylised editable avatar -->
+  <path d="M742 426Q750 343 804 323Q864 299 925 329Q980 358 988 430Z" fill="#101225" stroke="#29254e" stroke-width="2"/>
+  <path d="M793 346Q817 323 856 324Q900 326 927 352L950 427H767Z" fill="#17182e"/>
+  <path d="M816 336L843 385L866 336L881 336L860 405L840 405L805 348Z" fill="#202044"/>
+  <path d="M823 344L840 365L856 345" fill="none" stroke="#a45cff" stroke-width="4"/>
+  <path d="M823 219Q828 163 886 165Q939 169 939 228L929 286Q919 325 875 330Q832 320 817 281Z" fill="#b9785d"/>
+  <path d="M815 236Q793 189 836 157Q883 126 922 158Q957 181 941 243L928 215Q910 195 878 198Q849 197 827 224Z" fill="#171321"/>
+  <path d="M824 209Q834 164 886 164Q927 167 941 202Q910 183 882 187Q849 184 824 209Z" fill="#292033"/>
+  <path d="M836 238Q854 225 870 237M891 237Q909 225 924 237" stroke="#161321" stroke-width="8" stroke-linecap="round"/>
+  <path d="M838 242L870 243M891 243L924 242" stroke="#171321" stroke-width="5"/>
+  <path d="M880 248L874 277L890 280" stroke="#7d463e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M862 299Q882 310 902 296" stroke="#713b39" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M822 219Q841 204 870 216L873 250Q846 262 827 248Z" fill="#111323" fill-opacity=".9" stroke="#28243d" stroke-width="3"/>
+  <path d="M890 216Q914 204 934 219L929 249Q908 261 888 250Z" fill="#111323" fill-opacity=".9" stroke="#28243d" stroke-width="3"/>
+  <path d="M873 230L889 230" stroke="#111323" stroke-width="5"/>
+  <text x="907" y="409" fill="#a85aff" font-size="27" font-weight="800" font-family="Arial">K</text>
+  <path d="M626 194l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z" fill="#a04cff"/>
+
+  <!-- About -->
+  <rect x="0" y="490" width="1120" height="214" fill="#0b0e20" fill-opacity=".72"/>
+  <rect x="102" y="513" width="6" height="24" rx="3" fill="#a64bff"/>
+  <text x="120" y="532" class="heading muted">About Me</text>
+  <path d="M104 550V568" stroke="#a64bff" stroke-width="2"/>
+  <text x="116" y="568" class="white" font-size="22" font-weight="700">Turning Ideas Into Reality</text>
+  <text x="103" y="598" class="muted body">I'm a Computer Science student at Coventry University</text>
+  <text x="103" y="620" class="muted body">London, passionate about coding, AI and creating</text>
+  <text x="103" y="642" class="muted body">innovative solutions for a better tomorrow.</text>
+  <rect x="103" y="658" width="121" height="33" rx="17" fill="url(#purple)"/>
+  <text x="163" y="680" class="white small" text-anchor="middle" font-weight="600">Learn More  →</text>
+  <rect x="558" y="522" width="513" height="137" rx="17" fill="url(#panel)" stroke="#24264d"/>
+  <g fill="#9b68ff" text-anchor="middle">
+    <path d="M624 561h33l-16 10Z M628 563v13h25v-13" /><path d="M748 559l-11 11 11 11M766 559l11 11-11 11M761 556l-8 29" fill="none" stroke="#9b68ff" stroke-width="4"/>
+    <path d="M879 551l5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1Z"/>
+    <path d="M988 552a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M994 563l6 18 6-18" />
+  </g>
+  <g class="white" font-size="14" text-anchor="middle"><text x="640" y="605" font-weight="700">BSc</text><text x="640" y="627" class="muted">Computer Science</text><text x="758" y="605" font-weight="700">1+</text><text x="758" y="627" class="muted">Projects</text><text x="884" y="605" font-weight="700">Passionate</text><text x="884" y="627" class="muted">Developer</text><text x="1000" y="605" font-weight="700">London, UK</text></g>
+
+  <!-- Projects -->
+  <rect x="102" y="722" width="6" height="24" rx="3" fill="#a64bff"/>
+  <text x="120" y="741" class="heading muted">My Projects</text>
+  <text x="1060" y="741" class="muted small" text-anchor="end">View All Projects  →</text>
+  <g>
+    <rect x="103" y="757" width="304" height="128" rx="17" fill="url(#panel)" stroke="#30285f"/>
+    <rect x="103" y="757" width="304" height="76" rx="17" fill="url(#cardart)"/>
+    <rect x="103" y="817" width="304" height="16" fill="#14163a" opacity=".6"/>
+    <rect x="127" y="773" width="76" height="45" rx="5" fill="#080d25" stroke="#5e48c5"/><rect x="211" y="768" width="91" height="50" rx="5" fill="#11133a" stroke="#7043e6"/><rect x="309" y="779" width="75" height="39" rx="5" fill="#080d25" stroke="#5e48c5"/>
+    <text x="116" y="855" class="white" font-size="14" font-weight="700">UIE – Universal Intelligence</text><text x="116" y="875" class="muted small">AI-Powered Search &amp; Knowledge</text>
+    <rect x="431" y="757" width="304" height="128" rx="17" fill="url(#panel)" stroke="#30285f"/>
+    <rect x="431" y="757" width="304" height="76" rx="17" fill="#18265c"/>
+    <path d="M487 815L556 765L665 765L609 833Z" fill="#0b1028" stroke="#6674d8" stroke-width="2"/><path d="M505 813L562 775L641 775" stroke="#a3a8ff" stroke-width="2"/>
+    <text x="444" y="855" class="white" font-size="14" font-weight="700">Portfolio Website</text><text x="444" y="875" class="muted small">Modern CV Portfolio</text>
+    <rect x="759" y="757" width="304" height="128" rx="17" fill="url(#panel)" stroke="#30285f"/>
+    <rect x="759" y="757" width="304" height="76" rx="17" fill="#39205e"/>
+    <path d="M759 806L820 778L884 791L946 765L1063 796V833H759Z" fill="#c16c54"/><path d="M859 790l18 2 7 15h-35l-6-13z" fill="none" stroke="#d5baff" stroke-width="3"/><path d="M846 794h42l-6 19h-29z" fill="none" stroke="#d5baff" stroke-width="3"/><circle cx="852" cy="818" r="4" fill="#d5baff"/><circle cx="877" cy="818" r="4" fill="#d5baff"/>
+    <text x="772" y="855" class="white" font-size="14" font-weight="700">Ecommerce Store</text><text x="772" y="875" class="muted small">Full Stack Project</text>
+  </g>
+  <g fill="#171b3c" stroke="#39335f"><circle cx="381" cy="855" r="15"/><circle cx="709" cy="855" r="15"/><circle cx="1037" cy="855" r="15"/></g>
+  <g class="white" font-size="18" text-anchor="middle"><text x="381" y="861">→</text><text x="709" y="861">→</text><text x="1037" y="861">→</text></g>
+
+  <!-- Skills -->
+  <rect x="102" y="920" width="6" height="24" rx="3" fill="#a64bff"/>
+  <text x="120" y="939" class="heading muted">Skills</text>
+  <text x="1060" y="939" class="muted small" text-anchor="end">View All  →</text>
+  <g class="muted" font-size="14" text-anchor="middle">
+    <rect x="121" y="956" width="83" height="36" rx="18" class="pill"/><text x="162" y="979">Python</text>
+    <rect x="220" y="956" width="111" height="36" rx="18" class="pill"/><text x="275" y="979">JavaScript</text>
+    <rect x="347" y="956" width="74" height="36" rx="18" class="pill"/><text x="384" y="979">HTML</text>
+    <rect x="437" y="956" width="70" height="36" rx="18" class="pill"/><text x="472" y="979">CSS</text>
+    <rect x="523" y="956" width="76" height="36" rx="18" class="pill"/><text x="561" y="979">React</text>
+    <rect x="615" y="956" width="94" height="36" rx="18" class="pill"/><text x="662" y="979">FastAPI</text>
+    <rect x="725" y="956" width="70" height="36" rx="18" class="pill"/><text x="760" y="979">SQL</text>
+    <rect x="811" y="956" width="67" height="36" rx="18" class="pill"/><text x="844" y="979">Git</text>
+    <rect x="894" y="956" width="82" height="36" rx="18" class="pill"/><text x="935" y="979">Figma</text>
+    <rect x="992" y="956" width="68" height="36" rx="18" class="pill"/><text x="1026" y="979">More...</text>
+  </g>
+
+  <!-- Mobile preview -->
+  <rect x="1151" y="80" width="363" height="850" rx="57" fill="#02030a" stroke="#77719c" stroke-width="3"/>
+  <rect x="1160" y="89" width="345" height="832" rx="49" fill="#080b19" stroke="#26264b" stroke-width="2"/>
+  <g clip-path="url(#phoneClip)">
+    <rect x="1173" y="108" width="319" height="800" fill="#090c1b"/>
+    <path d="M1173 108H1492V168H1173Z" fill="#11142a"/>
+    <text x="1190" y="148" fill="#9f55ff" font-size="36" font-weight="800" font-family="Arial">K</text>
+    <rect x="1324" y="119" width="103" height="38" rx="19" fill="url(#purple)"/><text x="1375" y="143" class="white small" text-anchor="middle">Contact ↗</text>
+    <circle cx="1462" cy="138" r="20" fill="#171a38" stroke="#39345f"/><path d="M1452 132h20M1452 138h20M1452 144h20" stroke="#d9d7ff" stroke-width="2"/>
+    <rect x="1187" y="192" width="110" height="30" rx="15" fill="#101a30" stroke="#263454"/><circle cx="1202" cy="207" r="4" fill="#22d99a"/><text x="1215" y="212" class="muted" font-size="13">Hello, I'm</text>
+    <text x="1187" y="272" class="white" font-size="36" font-weight="800">Kushal <tspan fill="#a34cff">Tamang</tspan></text>
+    <text x="1187" y="304" class="white" font-size="14" font-weight="600">Computer Science Student &amp; Developer</text>
+    <text x="1187" y="343" class="muted" font-size="14">I build modern, responsive and interactive</text><text x="1187" y="365" class="muted" font-size="14">web experiences with passion for technology.</text>
+    <rect x="1187" y="388" width="179" height="50" rx="25" fill="url(#purple)"/><text x="1276" y="418" class="white" font-size="14" text-anchor="middle">View My Projects →</text>
+    <circle cx="1412" cy="413" r="25" fill="#10132c" stroke="#6043bb"/><circle cx="1412" cy="406" r="7" fill="#c6c4ff"/><path d="M1399 425q13-18 26 0" fill="#c6c4ff"/>
+    <!-- mini portrait -->
+    <rect x="1220" y="466" width="226" height="205" rx="25" transform="rotate(4 1333 568)" fill="url(#purple)" fill-opacity=".35" stroke="#984cff" stroke-width="2"/>
+    <path d="M1250 665Q1265 596 1330 592Q1400 596 1415 665Z" fill="#121329"/>
+    <path d="M1290 533Q1290 492 1336 491Q1381 494 1382 540L1372 580Q1357 600 1335 600Q1304 592 1294 568Z" fill="#b9785d"/>
+    <path d="M1289 542Q1278 500 1315 480Q1360 459 1381 499L1386 538Q1360 511 1332 514Q1305 511 1289 542Z" fill="#171321"/>
+    <path d="M1300 540h31v18h-31zM1342 540h31v18h-31z" fill="#111323" stroke="#29243e" stroke-width="3"/>
+    <path d="M1331 547h11" stroke="#111323" stroke-width="4"/>
+    <text x="1371" y="653" fill="#a85aff" font-size="20" font-weight="800" font-family="Arial">K</text>
+    <rect x="1187" y="713" width="5" height="21" rx="2" fill="#a64bff"/><text x="1202" y="730" class="muted" font-size="18" font-weight="700">About Me</text>
+    <text x="1187" y="768" class="white" font-size="19" font-weight="700">Turning Ideas Into Reality</text>
+    <text x="1187" y="795" class="muted" font-size="13">I'm a Computer Science student at Coventry</text><text x="1187" y="815" class="muted" font-size="13">University London, passionate about coding,</text><text x="1187" y="835" class="muted" font-size="13">AI and creating innovative solutions.</text>
+    <rect x="1187" y="852" width="131" height="36" rx="18" fill="url(#purple)"/><text x="1252" y="875" class="white small" text-anchor="middle">Learn More →</text>
+    <text x="1187" y="917" class="muted" font-size="17" font-weight="700">Skills</text>
+  </g>
+</svg>
