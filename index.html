@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover local wellbeing services, activities and community support.">
+  <meta name="theme-color" content="#102f2b">
+  <title>CommonGround — Community Wellbeing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="CommonGround home">
+        <span class="brand-symbol"><span></span><span></span><span></span><span></span></span>
+        <span>common<span class="brand-light">ground</span><small>COMMUNITY WELLBEING</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav"
+        aria-label="Open navigation"><span></span><span></span></button>
+      <nav id="mainNav" aria-label="Main navigation">
+        <a href="#services">Explore support</a><a href="#events">What's on</a><a href="#stories">Our community</a><a
+          href="#contact">Contact</a>
+        <a class="nav-cta" href="#booking">Find your next step <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE CLOSER TO WELLBEING</div>
+          <h1>Good things<br>grow <em>together.</em></h1>
+          <p class="hero-lead">Find your people, discover local support and make space for a healthier, happier
+            everyday.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#services">Explore what we offer <span>↗</span></a>
+            <a class="text-link" href="#events">See what's happening <span>→</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack"><i>J</i><i>A</i><i>M</i><i>+</i></div><span>A welcoming place for
+              <strong>everyone.</strong></span>
+          </div>
+        </div>
+        <div class="hero-art reveal" data-delay="120">
+          <div class="art-frame">
+            <div class="art-topline"><span>YOUR COMMUNITY, YOUR WAY</span><span class="live-dot">● HERE FOR YOU</span>
+            </div>
+            <div class="art-landscape">
+              <div class="art-sun"></div>
+              <div class="art-hill hill-back"></div>
+              <div class="art-hill hill-front"></div>
+              <div class="art-person person-one"><b></b><i></i></div>
+              <div class="art-person person-two"><b></b><i></i></div>
+              <div class="art-flower flower-one">✳</div>
+              <div class="art-flower flower-two">✳</div>
+            </div>
+            <div class="art-caption"><span class="caption-icon">✦</span>
+              <div><strong>Small steps. Real connection.</strong><small>Wellbeing begins where you are.</small></div>
+              <span class="caption-arrow">↗</span>
+            </div>
+          </div>
+          <div class="floating-note note-top"><span>✿</span>
+            <div><b>Feel better</b><small>at your own pace</small></div>
+          </div>
+          <div class="floating-note note-bottom"><span class="note-check">✓</span>
+            <div><b>Made for you</b><small>and your neighbourhood</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>SCROLL TO FIND YOUR NEXT STEP</span><span
+          class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="container intro-grid">
+        <p class="intro-kicker">A COMMUNITY THAT<br><em>CARES.</em></p>
+        <p class="intro-copy">Whether you're looking for a little support, a new routine or a friendly face, there's a
+          place for you here.</p>
+        <a class="round-link" href="#services" aria-label="Explore services">↓</a>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark-eyebrow">01 — FIND YOUR SUPPORT</p>
+            <h2>What would help<br><em>you feel good?</em></h2>
+          </div>
+          <p class="section-intro">Start wherever you are. Explore support that fits your life, your interests and your
+            pace.</p>
+        </div>
+        <div class="search-wrap reveal"><span class="search-icon">⌕</span><input id="serviceSearch" type="search"
+            placeholder="Search support, e.g. stress, walking, family..." aria-label="Search wellbeing services"><span
+            class="search-hint">TRY A KEYWORD</span></div>
+        <div class="service-grid" id="serviceGrid">
+          <article class="service-card card-sage"
+            data-search="mental health stress anxiety listening counselling wellbeing mood">
+            <div class="service-card-top"><span class="service-number">01 / MIND</span><span class="card-arrow">↗</span>
+            </div>
+            <div class="service-visual visual-mind"><span class="visual-sun"></span><span
+                class="visual-ring"></span><span class="visual-star">✳</span></div>
+            <div class="service-card-copy">
+              <h3>Mental wellbeing</h3>
+              <p>A listening ear, practical guidance and pathways to local support.</p><a href="#contact">Explore
+                support <span>→</span></a>
+            </div>
+          </article>
+          <article class="service-card card-peach"
+            data-search="physical activity fitness walking exercise movement sport outdoors">
+            <div class="service-card-top"><span class="service-number">02 / BODY</span><span class="card-arrow">↗</span>
+            </div>
+            <div class="service-visual visual-move"><span class="move-shape shape-a"></span><span
+                class="move-shape shape-b"></span><span class="move-person">✦</span></div>
+            <div class="service-card-copy">
+              <h3>Move more</h3>
+              <p>Friendly walks, gentle exercise and activities for different abilities.</p><a href="#events">Explore
+                activities <span>→</span></a>
+            </div>
+          </article>
+          <article class="service-card card-lilac"
+            data-search="family parenting children young people family support carers">
+            <div class="service-card-top"><span class="service-number">03 / FAMILY</span><span
+                class="card-arrow">↗</span></div>
+            <div class="service-visual visual-family"><span class="family-circle circle-a"></span><span
+                class="family-circle circle-b"></span><span class="family-circle circle-c"></span><span
+                class="family-heart">♡</span></div>
+            <div class="service-card-copy">
+              <h3>Family support</h3>
+              <p>Helpful advice, parent groups and support for families and carers.</p><a href="#contact">Explore
+                support <span>→</span></a>
+            </div>
+          </article>
+          <article class="service-card card-blue"
+            data-search="social connection loneliness community groups friendship meet">
+            <div class="service-card-top"><span class="service-number">04 / TOGETHER</span><span
+                class="card-arrow">↗</span></div>
+            <div class="service-visual visual-connect"><span class="connect-orbit orbit-a"></span><span
+                class="connect-orbit orbit-b"></span><span class="connect-core">✳</span></div>
+            <div class="service-card-copy">
+              <h3>Social connection</h3>
+              <p>Meet people, share interests and feel part of your neighbourhood.</p><a href="#events">Find your people
+                <span>→</span></a>
+            </div>
+          </article>
+        </div>
+        <p id="searchStatus" class="search-status" aria-live="polite">Showing all 4 support areas.</p>
+        <div class="more-support reveal">
+          <div><span class="more-icon">✳</span><strong>Not sure where to begin?</strong>
+            <p>That's okay. Our team can help you work out a first step.</p>
+          </div><a href="#contact" class="button button-outline">Talk to our team <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section events-section" id="events">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark-eyebrow">02 — MAKE A CONNECTION</p>
+            <h2>Something good<br>is <em>happening.</em></h2>
+          </div>
+          <p class="section-intro">Try something new, meet someone or simply make a little time for yourself.</p>
+        </div>
+        <div class="events-list">
+          <article class="event-row reveal">
+            <div class="event-date"><strong>26</strong><span>NOV</span></div>
+            <div class="event-info"><span class="event-tag">MIND & WELLBEING</span>
+              <h3>Mindful morning</h3>
+              <p>Gentle breathing and simple ways to manage everyday stress.</p>
+            </div>
+            <div class="event-meta"><span>10:00 — 11:00</span><span>Community room</span></div><a class="event-link"
+              href="#booking" aria-label="Register for Mindful morning">↗</a>
+          </article>
+          <article class="event-row reveal">
+            <div class="event-date date-green"><strong>29</strong><span>NOV</span></div>
+            <div class="event-info"><span class="event-tag">GET ACTIVE</span>
+              <h3>Neighbourhood walk</h3>
+              <p>A relaxed group walk, with options to take a shorter route.</p>
+            </div>
+            <div class="event-meta"><span>11:00 — 12:00</span><span>Meet at the hub</span></div><a class="event-link"
+              href="#booking" aria-label="Register for Neighbourhood walk">↗</a>
+          </article>
+          <article class="event-row reveal">
+            <div class="event-date date-orange"><strong>03</strong><span>DEC</span></div>
+            <div class="event-info"><span class="event-tag">FAMILY & FRIENDS</span>
+              <h3>Family coffee morning</h3>
+              <p>An informal space for parents and carers to meet and share ideas.</p>
+            </div>
+            <div class="event-meta"><span>09:30 — 10:30</span><span>Community room</span></div><a class="event-link"
+              href="#booking" aria-label="Register for Family coffee morning">↗</a>
+          </article>
+        </div>
+        <p class="prototype-note">Illustrative event information for this prototype. Confirm dates and availability with
+          the hub.</p>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-decoration deco-one"></div>
+      <div class="booking-decoration deco-two"></div>
+      <div class="container booking-layout">
+        <div class="booking-copy reveal">
+          <p class="eyebrow light-eyebrow">03 — TAKE THE FIRST STEP</p>
+          <h2>Save a little<br>space for <em>you.</em></h2>
+          <p>Found something you'd like to try? Register your interest and take that first step towards connecting with
+            your community.</p>
+          <div class="booking-assurance"><span>✓</span> Simple, friendly and open to everyone.</div>
+        </div>
+        <form id="bookingForm" class="booking-form reveal" data-delay="100">
+          <div class="form-heading"><span>YOUR NEXT STEP</span><span class="form-step">01 — 01</span></div>
+          <h3>Register your interest</h3>
+          <p class="form-description">Tell us a little about yourself.</p>
+          <label for="fullName">Your name <span>*</span></label><input id="fullName" name="fullName" autocomplete="name"
+            placeholder="e.g. Alex Morgan" required>
+          <label for="email">Email address <span>*</span></label><input id="email" name="email" type="email"
+            autocomplete="email" placeholder="you@example.com" required>
+          <label for="eventChoice">What would you like to join? <span>*</span></label><select id="eventChoice"
+            name="eventChoice" required>
+            <option value="">Choose an activity</option>
+            <option>Mindful morning — 26 November</option>
+            <option>Neighbourhood walk — 29 November</option>
+            <option>Family coffee morning — 3 December</option>
+          </select>
+          <label class="consent"><input type="checkbox" required><span>I understand this is a demonstration form and no
+              real booking will be made.</span></label>
+          <button class="button button-submit" type="submit">Send my interest <span>↗</span></button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          <small class="form-footnote">Your details are not stored or sent anywhere in this prototype.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="section stories-section" id="stories">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow dark-eyebrow">04 — THE GOOD WE GROW</p>
+            <h2>Little moments.<br><em>Big difference.</em></h2>
+          </div>
+          <p class="section-intro">A stronger community is made of everyday moments, shared experiences and people
+            showing up for one another.</p>
+        </div>
+        <div class="story-grid">
+          <article class="story-card story-feature reveal">
+            <div class="story-art story-art-one"><span class="story-art-sun"></span><span
+                class="story-art-word">HELLO<br>NEIGHBOUR</span><span class="story-art-flower">✳</span></div>
+            <div class="story-copy"><span class="story-category">COMMUNITY NEWS</span>
+              <h3>A new reason to get outside</h3>
+              <p>Our example weekly walking group is designed to make fresh air, movement and conversation feel easy to
+                join.</p><a href="#events">Discover activities <span>→</span></a>
+            </div>
+          </article>
+          <article class="story-card reveal" data-delay="100">
+            <div class="story-art story-art-two"><span class="story-bubble bubble-one">♡</span><span
+                class="story-bubble bubble-two">✳</span><span class="story-art-word">BETTER<br>TOGETHER</span></div>
+            <div class="story-copy"><span class="story-category">COMMUNITY STORY</span>
+              <h3>Finding connection close to home</h3>
+              <p>Local groups can help people build confidence, share skills and feel part of something.</p><a
+                href="#contact">Get involved <span>→</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="prototype-note">These are sample editorial cards, not verified reports or testimonials.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-title reveal">
+          <p class="eyebrow light-eyebrow">YOU DON'T HAVE TO FIGURE IT OUT ALONE</p>
+          <h2>Let's find your<br><em>way forward.</em></h2>
+          <p>Not sure which service is right for you? Reach out. A friendly conversation can be a good place to start.
+          </p>
+        </div>
+        <div class="contact-panel reveal" data-delay="100">
+          <div class="contact-line"><span>EMAIL</span><a
+              href="mailto:hello@communityhub.example">hello@communityhub.example ↗</a></div>
+          <div class="contact-line"><span>CALL</span><a href="tel:02000000000">020 0000 0000 ↗</a></div>
+          <div class="contact-line"><span>VISIT</span>
+            <p>Your local community centre</p>
+          </div>
+          <div class="contact-bottom"><span class="contact-mark">✳</span><small>Fictional demonstration contact details.
+              Replace with verified local information before publication.</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner"><a class="footer-brand" href="#top">common<span>ground</span></a><span>© 2026
+        CommonGround — website prototype</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
